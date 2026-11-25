@@ -1,0 +1,32 @@
+# NEVER publish the re-identification mapping or intermediate name-bearing files.
+reports/_private_mapping.csv
+reports/interactions_clean.csv
+scripts/__pycache__/
+*.pyc
+
+# Run logs and smoke tests
+reports/_log_*.txt
+reports/cornac_harmonized/*_smoke*
+scripts/CornacExp-*.log
+
+# Experiment outputs belong with the dataset release, not in the code repository.
+reports/
+release/benchmark/*results*
+release/benchmark/*_ci.csv
+release/benchmark/*_ci.md
+release/benchmark/*per_user*
+release/benchmark/pairwise_tests.csv
+release/benchmark/bucket_tests.csv
+release/benchmark/bucket_tests.md
+release/benchmark/seed_repeats.csv
+release/benchmark/seed_repeats.md
+release/benchmark/er_propagation.md
+release/benchmark/er_propagation_sensitivity.md
+release/benchmark/hybrid_lambda_sweep.csv
+release/benchmark/hybrid_sensitivity.csv
+release/benchmark/cornac_sota.md
+release/benchmark/cornac_harmonized.md
+release/benchmark/recommenders_sota.md
+release/benchmark/strict_identity/RESULTS.md
+release/benchmark/strict_identity/results_*.csv
+annotation/superseded/agreement_report.json
