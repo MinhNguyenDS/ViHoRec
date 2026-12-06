@@ -47,6 +47,11 @@ Both repositories carry the tag `v2.0`. No Zenodo DOI is claimed. Metric tables,
 intervals, and per-key result files are not stored in this repository;
 `scripts/sync_hf_release.py` copies them to the Hugging Face dataset.
 
+Rerunning this release reproduces the benchmark from the processed files and the
+pipeline above. It does not reconstruct the original crawl: the exact start and
+stop times of individual crawl jobs were not logged. Raw pages, review text,
+display names, and the name-to-pseudonym map are not in the release.
+
 ## Reproduce end-to-end
 ```bash
 cd dataset_release/scripts
